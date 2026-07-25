@@ -1,0 +1,15 @@
+deb https://deb.debian.org/debian trixie main non-free-firmware
+
+deb-src https://deb.debian.org/debian trixie main non-free-firmware
+
+deb https://deb.debian.org/debian-security trixie-security main non-free-firmware
+deb-src https://deb.debian.org/debian-security trixie-security main non-free-firmware
+
+# trixie-updates, to get updates before a point release is made;
+# see https://www.debian.org/doc/manuals/debian-reference/ch02.en.html#_updates_and_backports
+deb https://deb.debian.org/debian trixie-updates main non-free-firmware
+deb-src https://deb.debian.org/debian trixie-updates main non-free-firmware
+
+# trixie-backports, previously on backports.debian.org
+deb https://deb.debian.org/debian trixie-backports main non-free-firmware
+deb-src https://deb.debian.org/debian trixie-backports main non-free-firmware
